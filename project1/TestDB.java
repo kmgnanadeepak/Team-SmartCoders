@@ -3,7 +3,7 @@ import java.sql.Connection;
 
 public class TestDB {
 
-    public static void main(String[] args) {
+    public static void main(String[] args){
 
         Connection con = DBconnection.getConnection();
 
